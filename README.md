@@ -1,7 +1,7 @@
 
   # Portifolio || Djibril Mugisha
 
-  This is a code bundle for Portifolio || Djibril Mugisha. The original project is available at https://www.figma.com/design/eiWnFT83TeNRiPvPRuHUdW/Portifolio-%7C%7C-Djibril-Mugisha.
+  My first Portifolio
 
   ## Running the code
 
